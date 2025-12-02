@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parkinson's Disease Detection</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+            background-color: #f4f4f4;
+            color: #333;
+            overflow-x: hidden;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 10px;
+            background: #004466;
+            color: white;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: all 0.3s ease-in-out;
+        }
+        .shrink {
+            padding: 0px 0px;
+            background: #003355;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+        }
+        nav ul li {
+            margin: 0 20px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1em;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #ffcc00;
+        }
+        .hero {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(to right, #004466, #0088aa);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        .hero h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            transform: scale(0.9);
+            animation: zoomIn 1s ease-in-out forwards;
+        }
+        .hero p {
+            font-size: 1.4em;
+            max-width: 600px;
+            margin: auto;
+            opacity: 0;
+            animation: fadeIn 1.5s ease-in-out forwards 0.5s;
+        }
+        section {
+            padding: 80px 50px;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .content {
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.8;
+        }
+        .btn {
+            padding: 12px 25px;
+            border: none;
+            background: #ffcc00;
+            color: #004466;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: transform 0.3s, background 0.3s;
+            border-radius: 5px;
+        }
+        .btn:hover {
+            background: #ffaa00;
+            transform: scale(1.1);
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #004466;
+            color: white;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes zoomIn {
+            from { transform: scale(0.9); }
+            to { transform: scale(1); }
+        }
+        .fade-in {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+        }
+    </style>
+</head>
+<body>
+    <header id="header">
+        <div class="logo"> <img src="symbol.jpg" alt="Project Logo" width="50"> </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#importance">Why Test?</a></li>
+                <li><a href="#prediction">Prediction</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <div class="hero" id="home">
+        <div>
+            <h1>Parkinson's Disease Detection</h1>
+            <p>Using advanced machine learning to detect Parkinson’s disease through voice features.</p>
+        </div>
+    </div>
+    
+    <section id="about"><br><br><br><br><br><br><br>
+        <h2>About Parkinson’s Disease</h2>
+        <div class="content">
+            <p>Parkinson’s disease is a chronic and progressive neurological disorder that primarily affects movement. It is caused by the gradual degeneration of dopamine-producing neurons in the brain, particularly in the substantia nigra, a region that plays a crucial role in motor control. The loss of dopamine leads to the hallmark symptoms of Parkinson’s, including tremors, muscle stiffness, bradykinesia (slowness of movement), and postural instability. Additionally, non-motor symptoms such as cognitive impairment, depression, sleep disturbances, and autonomic dysfunction can significantly impact an individual’s quality of life.</p>
+            <p>Although the exact cause of Parkinson’s remains unknown, researchers believe that a combination of genetic and environmental factors contribute to its development. While there is currently no cure for Parkinson’s, various treatment options, including medication, physical therapy, and lifestyle changes, can help manage symptoms and improve patient outcomes. Early detection and intervention are critical in slowing the progression of the disease and enhancing the quality of life for those affected.</p>
+            <p>One of the most promising areas of early detection is voice analysis. Research has shown that vocal changes, such as reduced volume, monotone speech, and difficulty in articulation, are among the early indicators of Parkinson’s disease. By analyzing voice features through advanced machine learning techniques, we can detect these subtle changes and provide an early warning system for potential Parkinson’s diagnosis. This approach offers a non-invasive, cost-effective, and accessible method for identifying at-risk individuals and enabling timely medical intervention.</p>
+            <br><br><br><br>
+        </div>
+    </section>
+    
+    <section id="importance"><br><br><br><br><br><br><br><br><br><br><br><br>
+        <h2>Why is Testing Necessary?</h2>
+        <div class="content">
+            <p>Early detection of Parkinson’s disease is essential as it allows patients to seek medical intervention sooner, leading to improved symptom management and quality of life.</p>
+            <p>Testing helps in planning long-term healthcare strategies, including medication, physiotherapy, and other supportive treatments that can slow down the progression of the disease.</p>
+            <p>Since Parkinson’s affects movement and cognitive functions over time, early identification enables individuals to make necessary lifestyle modifications that can help them retain independence for a longer period.</p>
+            <p>Using voice-based detection models, we provide a non-invasive, quick, and accessible testing method that can be used remotely, making early diagnosis easier for people who may not have immediate access to neurologists.</p>
+            <p>Ultimately, testing ensures that individuals at risk are identified early, enabling research and medical advancements to target Parkinson’s more effectively.</p>
+        </div>
+    </section>
+    
+    <section id="prediction">
+        <br><br><br><br><br><br><br>
+        <h2>Try the Prediction Model</h2>
+        <div class="content">
+            <p>Enter your voice features and let our AI analyze it to predict the possibility of Parkinson’s disease.</p>
+            <button class="btn" onclick="window.open('http://localhost:8501/', '_blank');">Test Now</button>
+
+        </div>
+    </section>
+    
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <div class="content">
+            <p>For inquiries or collaborations, reach out to us via email.</p>
+            <p>raiv5253gmail.com</p>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 Parkinson's Detection Project. All rights reserved.</p>
+    </footer>
+    
+    <script>
+        document.addEventListener("scroll", function() {
+            const header = document.getElementById("header");
+            if (window.scrollY > 50) {
+                header.classList.add("shrink");
+            } else {
+                header.classList.remove("shrink");
+            }
+        });
+        const sections = document.querySelectorAll("section");
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("fade-in");
+                }
+            });
+        }, { threshold: 0.2 });
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
